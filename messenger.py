@@ -5,7 +5,7 @@ import resend
 from email.message import EmailMessage
 load_dotenv(override=True)
 
-resend.api_key = os.getenv("RESEND_API_KEY_K2")
+resend.api_key = os.getenv("RESEND_API_KEY")
 EMAIL_ADDRESS_FROM = os.getenv("EMAIL_ADDRESS_FROM")
 EMAIL_ADDRESS_TO = os.getenv("EMAIL_ADDRESS_TO")
 
